@@ -4,7 +4,7 @@
       "key": "kubb_v5",
       "name": "酷播 v5",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/asd5205651/aiivideo/main/kubb-v5.js",
+      "api": "./kubb-v5.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -27,7 +27,7 @@
   "lives": [
     {
       "name": "酷播直播 v5",
-      "api": "https://raw.githubusercontent.com/asd5205651/aiivideo/main/kubb-v5.js",
+      "api": "./kubb-v5.js",
       "ext": {
         "api": "https://m10.kubb.tv",
         "rank": "https://rankv21.kubb.tv",
