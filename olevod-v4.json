@@ -4,7 +4,7 @@
       "key": "olevod_v1",
       "name": "欧乐影院 v4",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/asd5205651/aiivideo/main/olevod-v4.js",
+      "api": "./olevod-v4.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -26,7 +26,7 @@
   "lives": [
     {
       "name": "欧乐直播 v4",
-      "api": "https://raw.githubusercontent.com/asd5205651/aiivideo/main/olevod-v4.js",
+      "api": "./olevod-v4.js",
       "ext": {
         "api": "https://api.olelive.com",
         "img": "https://static.olelive.com",
